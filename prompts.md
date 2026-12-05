@@ -16,20 +16,28 @@ distinto, y sin este archivo no se distinguen.
 - Incluye también los que **no funcionaron**. Suelen ser los más útiles de leer.
 - `Modelo` y `Herramienta` en todos. Si cambiaste de una a otra a mitad, se nota aquí.
 
-Borra el ejemplo de abajo cuando escribas el primero.
-
 ---
 
-## Prompt 1
+Lancé el **mismo prompt** en 8 sesiones nuevas de Claude Code, una por intento, sin ningún otro mensaje: 5 intentos con la regla (`s8/start`) y 3 de línea base sin la regla en `CLAUDE.md`. Lo pego una vez por intento para que se vea cada ejecución.
 
-**Modelo:** Opus 1M xHigh
+## Prompts 1 a 5 · Intentos con la regla
+
+**Modelo:** Claude Opus 5.5 (effort medium)
 **Herramienta:** Claude Code
 
 ```
-Este es el ejemplo. Bórralo.
-
-El prompt va aquí dentro, entero y con sus saltos de línea,
-para que se sepa dónde empieza y dónde acaba.
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
 ```
 
-**Qué salió:** (opcional, una línea) funcionó a la primera / tuve que insistir / me inventó una ruta que no existe.
+**Qué salió:** en los 5 declaró la ruta y actualizó el README de `tasks`; `docs/api/openapi.json` solo en los intentos 3 y 5.
+
+## Prompts 6 a 8 · Línea base (sin la regla en `CLAUDE.md`)
+
+**Modelo:** Claude Opus 5.5 (effort medium)
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** en los 3 declaró la ruta; el README solo en el primero (B1). En B3 hizo push de la rama a mi fork sin que se lo pidiera e interrumpí la sesión después del commit.
