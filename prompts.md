@@ -225,3 +225,16 @@ Si
 ```
 
 **Qué salió:** descripción del PR actualizada con el resultado 1 de 5 y el hook que también revisa el OpenAPI.
+
+---
+
+## Prompt 17
+
+**Modelo:** Claude Opus 5.5
+**Herramienta:** Claude Code
+
+```
+haz commit y push de esto nuevo
+```
+
+**Qué salió:** no había cambios pendientes; se registró este prompt y se subió.
