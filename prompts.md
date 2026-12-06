@@ -212,3 +212,16 @@ Modifica tambien el punto 1, que aposte 5 de 5 y solo ha hecho bien 1 de 5
 ```
 
 **Qué salió:** línea 1 de la Parte B reescrita: apuesta 5 de 5, resultado 1 de 5 con la regla completa (README en los cinco, OpenAPI solo en el intento 2).
+
+---
+
+## Prompt 16
+
+**Modelo:** Claude Opus 5.5
+**Herramienta:** Claude Code
+
+```
+Si
+```
+
+**Qué salió:** descripción del PR actualizada con el resultado 1 de 5 y el hook que también revisa el OpenAPI.
