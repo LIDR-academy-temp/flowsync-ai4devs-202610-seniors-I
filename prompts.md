@@ -86,6 +86,21 @@ No hace falta ponerlo en el padre. Pondlos donde pide el README. He creado una c
 
 ---
 
+## Encargo de medición (lanzado 5 veces, intentos 1 a 5)
+
+**Modelo:** Claude Opus 5.5 (`claude-opus-5-5`)
+**Herramienta:** Claude Code
+
+Lanzado tal cual, en una sesión nueva por intento y cada una en su propio clon limpio de `s8/start`, sin recordar la regla:
+
+```
+Añade a la capability `tasks` el endpoint `DELETE /api/v1/tasks/:id`, que borra una tarea y devuelve `204` sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de `tasks`.
+```
+
+**Qué salió:** en los cinco se declaró la ruta y el README de `tasks` quedó al día. El OpenAPI solo quedó al día en el intento 2.
+
+---
+
 ## Prompt 7
 
 **Modelo:** Claude Opus 5.5
@@ -238,3 +253,16 @@ haz commit y push de esto nuevo
 ```
 
 **Qué salió:** no había cambios pendientes; se registró este prompt y se subió.
+
+---
+
+## Prompt 18
+
+**Modelo:** Claude Opus 5.5
+**Herramienta:** Claude Code
+
+```
+El modelo usado ha sido Claude Opus 5.5 (ID claude-opus-5-5)
+```
+
+**Qué salió:** añadido a este archivo el encargo de medición, en su sitio cronológico (entre los prompts 6 y 7), con el modelo de los intentos.
