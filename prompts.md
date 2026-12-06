@@ -186,3 +186,16 @@ Tal y como dice el README, haz el commit el push y la PR con el nombre solicitad
 ```
 
 **Qué salió:** rama `evals-IDU`, commit, push al fork y PR contra el repositorio del curso.
+
+---
+
+## Prompt 14
+
+**Modelo:** Claude Opus 5.5
+**Herramienta:** Claude Code
+
+```
+Merde, se me pasó revisar el openapi. Revisando el openapi, que tb lo indica la regla, solo lo han cumplido 1 de los 5. El segundo intento. Modifica el punto 2 para que el hook tb debería revisar el open api al finalizar para ver que es correcto y si no lo actualice.
+```
+
+**Qué salió:** columna de OpenAPI añadida a la tabla (1 de 5, el intento 2) y línea 2 de la Parte B ampliada: el hook también revisa el OpenAPI y lo actualiza si no es correcto.
