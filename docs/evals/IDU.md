@@ -29,6 +29,6 @@
 
 ## Parte B: las tres líneas
 
-1. Aposté 5 de 5 y salió 5 de 5, con los cinco intentos hechos.
+1. Aposté 5 de 5 y solo 1 de 5 lo hizo bien, con los cinco intentos hechos. El README quedó al día en los cinco, pero el OpenAPI solo en el intento 2, así que la regla completa solo se cumplió una vez.
 2. La convertiría en un hook que se ejecute siempre al terminar el trabajo sobre una capability. El hook saca los endpoints de `backend/start/routes.ts`, comprueba que esas mismas rutas aparecen en el README de la capability y, si falta alguna, da error para que el agente lo revise. Al finalizar también debe revisar que el documento OpenAPI es correcto y, si no lo es, actualizarlo, porque esa parte de la regla solo se cumplió en 1 de 5. Así falla en el momento, no en el PR ni en CI. Además, 5 de 5 son pocas muestras para fiarse, y comparar rutas contra el README es una comprobación determinista y fácil de validar, que no depende de que el modelo lea la regla.
 3. No mide si la regla sirve de algo: no hay línea base sin la regla en `CLAUDE.md`, así que no sé si el agente actualizaría el README igualmente sin ella. Tampoco revisa si, además de añadir el endpoint, se han actualizado bien sus referencias en las SPECS. Solo comprueba que el README menciona la ruta.
