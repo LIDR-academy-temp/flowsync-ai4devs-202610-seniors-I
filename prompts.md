@@ -29,8 +29,14 @@ Borra el ejemplo de abajo cuando escribas el primero.
 Lee el readme y explicame la tarea que tengo que hacer, tanto la parte A como la parte B. Creame una plantilla del archivo docs/evals/jml.md
 ```
 
-## Prompt 2, 3, 4, 5, 6, 7
+## Prompts 2, 3, 4, 5, 6, 7
 
 ```
 Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+## Prompt 8
+
+```
+please create a PR description for the current branch. Title: evals: medicion de la regla + prompts (jml)
 ```
