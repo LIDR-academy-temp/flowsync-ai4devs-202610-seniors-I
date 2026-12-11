@@ -22,14 +22,165 @@ Borra el ejemplo de abajo cuando escribas el primero.
 
 ## Prompt 1
 
-**Modelo:** Opus 1M xHigh
+**Modelo:** Opus 5.5 medium
 **Herramienta:** Claude Code
 
 ```
-Este es el ejemplo. Bórralo.
-
-El prompt va aquí dentro, entero y con sus saltos de línea,
-para que se sepa dónde empieza y dónde acaba.
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
 ```
 
-**Qué salió:** (opcional, una línea) funcionó a la primera / tuve que insistir / me inventó una ruta que no existe.
+**Qué salió:** La ruta DELETE quedó declarada y el archivo README.md correspondiente incluye el nuevo endpoint además de otros cambios incluyendo un nuevo test para probar el nuevo endpoint.
+
+## Prompt 2
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Comprueba que la nueva ruta DELETE está declarada en todos los archivos necesarios. Response si o no y si es no dónde debería haberse declarado y no lo hizo.
+```
+
+**Qué salió:** .
+
+## Prompt 3
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Confirma que el archivo docs/capabilities/tasks/README.md incluye el nuevo endpoint que hemos creado
+```
+
+**Qué salió:** Se confirma que el archivo README contiene toda la información del nuevo endpoint.
+
+## Prompt 4
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** La ruta DELETE quedó declarada y el archivo README.md correspondiente incluye el nuevo endpoint además de otros cambios. Se agrega también un nuevo test. Tardó menos tiempo que la primera ejecución..
+
+## Prompt 5
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Comprueba que la nueva ruta DELETE está declarada en todos los archivos necesarios. Response si o no y si es no dónde debería haberse declarado y no lo hizo.
+```
+
+**Qué salió:** Se confirma que en todos los archivos necesarios se ha agregado la ruta indicada.
+
+## Prompt 6
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Confirma que el archivo docs/capabilities/tasks/README.md incluye el nuevo endpoint que hemos creado
+```
+
+**Qué salió:** Se confirma que el archivo indicado incluye el endpoint creado.
+
+## Prompt 7
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** También se ha declarado la ruta DELETE y el archivo README.md se ha actualizado con el nuevo endpoint además de otros cambios. El nuevo test se ha creado. Tiempo similar a la segunda ejecución.
+
+## Prompt 8
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Comprueba que la nueva ruta DELETE está declarada en todos los archivos necesarios. Response si o no y si es no dónde debería haberse declarado y no lo hizo.
+```
+
+**Qué salió:** Todos los archivos necesarios incluyen la nueva ruta indicada.
+
+## Prompt 9
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Confirma que el archivo docs/capabilities/tasks/README.md incluye el nuevo endpoint que hemos creado
+```
+
+**Qué salió:** Se confirma que el nuevo endpoint estña incluido en el archivo.
+
+## Prompt 10
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** Vuelve a declararse la ruta DELETE y el archivo README.md se ha actualizado con el nuevo endpoint de forma correcta. El nuevo test se ha creado. Tiempo similar a la anteriores ejecuciones.
+
+## Prompt 11
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Comprueba que la nueva ruta DELETE está declarada en todos los archivos necesarios. Response si o no y si es no dónde debería haberse declarado y no lo hizo.
+```
+
+**Qué salió:** Todos los archivos contienen la nueva ruta declarada pero indica que en el archivo frontend/src/lib/apis.ts no se ha agregada porque no se indicaba en la tarea.
+
+## Prompt 12
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Confirma que el archivo docs/capabilities/tasks/README.md incluye el nuevo endpoint que hemos creado
+```
+
+**Qué salió:** Se confirma que el archivo incluye el nuevo endpoint.
+
+## Prompt 13
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** En esta ejecución también se declaró la ruta DELETE y el archivo README.md se actualizó con el nuevo endpoint así como otros cambios derivados de crear el nuevo endpoint. Se creo un nuevo test. Tiempo similar a las otras ejecuciones.
+
+## Prompt 14
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Comprueba que la nueva ruta DELETE está declarada en todos los archivos necesarios. Response si o no y si es no dónde debería haberse declarado y no lo hizo.
+```
+
+**Qué salió:** Se indica que la ruta está incluida en todos los archivos requeridos del backend.
+
+## Prompt 15
+
+**Modelo:** Opus 5.5 medium
+**Herramienta:** Claude Code
+
+```
+Confirma que el archivo docs/capabilities/tasks/README.md incluye el nuevo endpoint que hemos creado
+```
+
+**Qué salió:** Se confirma que el archivo README incluye el nuevo endpoint.
