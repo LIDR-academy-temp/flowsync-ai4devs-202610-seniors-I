@@ -252,3 +252,25 @@ sí, corrígelo y empújalo al PR
 ```
 
 **Qué salió:** corrigió `docs/evals/crt.md` (regla completa, tres lecturas del resultado y Parte B reescrita) y lo empujó al PR #190.
+
+## Prompt 23 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+enséñame cómo queda la parte B
+```
+
+**Qué salió:** mostró la Parte B y avisó de que se había alargado mucho para ser "tres líneas".
+
+## Prompt 24 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+sí, déjala más compacta y empújalo al PR
+```
+
+**Qué salió:** dejó la Parte B en tres puntos de dos o tres frases cada uno y lo empujó al PR #190.

@@ -48,34 +48,15 @@ hacer checkout de ella y arrancar con el trabajo del anterior dentro.
 
 ## Parte B: las tres líneas
 
-1. **Apuesta y resultado.** Aposté 5/5 y salió 5/5 en el README, con los cinco intentos válidos. Leída
-   al pie de la letra, la regla completa también sale 5/5. Pero el intento 5 dejó sin actualizar
-   `docs/api/openapi.json`, que es lo que comprueba la CI, así que "la regla se cumple" depende de qué
-   lectura de la regla se use.
+1. **Apuesta y resultado.** Aposté 5/5 y salió 5/5 en el README, con los cinco intentos válidos. Leída al
+   pie de la letra, la regla también se cumple 5/5, pero en el intento 5 el `docs/api/openapi.json`
+   versionado se quedó sin actualizar y la CI lo habría rechazado.
 
-2. **Qué haría con el número.** Reescribiría la regla y convertiría en algo ejecutable la parte que
-   todavía no lo es.
-   - **Reescribirla:** el `CLAUDE.md` se contradice a sí mismo. La regla dice que el OpenAPI "no tiene
-     fichero que generar", mientras que la sección de comandos del mismo archivo y la CI
-     (`.github/workflows/openapi.yml`, que ejecuta `openapi:check` en cada PR) tratan
-     `docs/api/openapi.json` como un fichero versionado que hay que regenerar. Con dos versiones de la
-     regla, el agente tiene permiso para seguir cualquiera de las dos, y en el intento 5 siguió la que
-     no pide regenerar el fichero.
-   - **Hacerla ejecutable:** la mitad del OpenAPI ya está en la CI, pero solo salta al abrir el PR, no
-     durante la sesión del agente. Un hook local que ejecute `openapi:check` antes de commitear cerraría
-     ese hueco. Para el README no hay ningún check. Uno mínimo comprobaría que cada ruta de
-     `start/routes.ts` del grupo `tasks` aparece en la tabla de endpoints del README.
-   - Un 5/5 en una muestra de cinco no demuestra que la regla sea fiable: solo dice que todavía no la
-     he visto fallar.
+2. **Qué haría.** Reescribir la regla y añadir un check para lo que no lo tiene. El `CLAUDE.md` se
+   contradice sobre el OpenAPI: la regla dice "no hay fichero que generar", pero la sección de comandos
+   y la CI tratan `docs/api/openapi.json` como un fichero versionado. Para el README no hay ningún check:
+   bastaría uno que compruebe que cada ruta de `tasks` aparece en su tabla de endpoints.
 
-3. **Lo que mi medición no mide.**
-   - **Qué regla se aplica:** la casilla del README no vio que la propia regla es ambigua. El intento 5
-     cumple la regla escrita y aun así rompe la CI, y eso solo apareció al mirar más allá de las dos
-     casillas.
-   - **Calidad:** la casilla solo mira si el README *menciona* el endpoint, no si lo que dice es cierto.
-     En el intento 5, el README afirma que el contrato está al día y el `openapi.json` versionado lo
-     contradice.
-   - **Ediciones de más:** no detecta cambios que nadie pidió, como el párrafo reescrito en el intento 3.
-   - **Línea base:** no hay comparación sin la regla en el `CLAUDE.md`. Este README tiene una tabla de
-     endpoints muy estructurada, y es posible que el modelo la actualice igual aunque la regla no
-     estuviera escrita. Sin esa línea base, el 5/5 no se puede atribuir a la regla.
+3. **Lo que no mide.** No hay línea base sin la regla. La tabla del README es tan estructurada que el
+   modelo podría actualizarla igual aunque la regla no estuviera escrita, así que el 5/5 no se puede
+   atribuir a la regla. Tampoco mide si lo que dice el README es cierto, solo si menciona el endpoint.
