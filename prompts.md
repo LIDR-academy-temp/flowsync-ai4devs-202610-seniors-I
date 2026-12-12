@@ -307,3 +307,25 @@ sí, añádelos y empújalo al PR
 ```
 
 **Qué salió:** añadió los prompts 25 a 27 y los empujó al PR #190.
+
+## Prompt 28 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+borra las ramas intento-1 a intento-5
+```
+
+**Qué salió:** borró las cinco ramas locales, que nunca se habían subido. Sus commits se pueden recuperar desde el reflog.
+
+## Prompt 29 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+añade este prompt a prompts.md y empújalo al PR
+```
+
+**Qué salió:** añadió los prompts 28 y 29 y los empujó al PR #190.
