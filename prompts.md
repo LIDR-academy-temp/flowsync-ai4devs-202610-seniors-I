@@ -208,3 +208,47 @@ sí, rellena prompts.md, usé Opus 5.5
 ```
 
 **Qué salió:** este archivo.
+
+## Prompt 19 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+commit y PR
+```
+
+**Qué salió:** commit en `evals-crt`, push al fork y PR #190 contra el repo del curso. Después lanzó el subagente `adversarial-reviewer` sobre el PR.
+
+## Prompt 20 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+¿qué dice el review adversarial?
+```
+
+**Qué salió:** todavía no había terminado.
+
+## Prompt 21 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+avísame cuando termine el review
+```
+
+**Qué salió:** el review ya había acabado: la Parte B daba por hecho que `openapi:check` no estaba en la CI, y el "4/5" no correspondía a la regla literal, porque el `CLAUDE.md` se contradice sobre el OpenAPI.
+
+## Prompt 22 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+sí, corrígelo y empújalo al PR
+```
+
+**Qué salió:** corrigió `docs/evals/crt.md` (regla completa, tres lecturas del resultado y Parte B reescrita) y lo empujó al PR #190.
