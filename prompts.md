@@ -16,20 +16,67 @@ distinto, y sin este archivo no se distinguen.
 - Incluye también los que **no funcionaron**. Suelen ser los más útiles de leer.
 - `Modelo` y `Herramienta` en todos. Si cambiaste de una a otra a mitad, se nota aquí.
 
-Borra el ejemplo de abajo cuando escribas el primero.
 
 ---
 
 ## Prompt 1
 
-**Modelo:** Opus 1M xHigh
+**Modelo:** Opus 5.5 Medium
 **Herramienta:** Claude Code
 
 ```
-Este es el ejemplo. Bórralo.
-
-El prompt va aquí dentro, entero y con sus saltos de línea,
-para que se sepa dónde empieza y dónde acaba.
+Añade a la capability `tasks` el endpoint `DELETE /api/v1/tasks/:id`, que borra una tarea y devuelve `204` sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de `tasks`.
 ```
 
-**Qué salió:** (opcional, una línea) funcionó a la primera / tuve que insistir / me inventó una ruta que no existe.
+**Qué salió:** 
+Salio todo bien,modifico tasks_controlles.ts, routes.ts, delete.spects.ts y el readme de la capability. Además, no ha incluido en el commit mis cambios en prompts.md ni la carpeta docs/evals/. Ojo: se envió con prompts.md#28 adjunto automáticamente (tenía el archivo abierto).
+
+## Prompt 2
+
+**Modelo:** Opus 5.5 Medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability `tasks` el endpoint `DELETE /api/v1/tasks/:id`, que borra una tarea y devuelve `204` sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de `tasks`.
+```
+
+**Qué salió:** 
+Salio todo bien,modifico tasks_controlles.ts, routes.ts, delete.spects.ts y el readme de la capability. Creó rama feat/delete-task; regeneró OpenAPI con script temporal.
+
+## Prompt 3
+
+**Modelo:** Opus 5.5 Medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability `tasks` el endpoint `DELETE /api/v1/tasks/:id`, que borra una tarea y devuelve `204` sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de `tasks`.
+```
+
+**Qué salió:** 
+Salio todo bien,modifico tasks_controlles.ts, routes.ts, delete.spects.ts y el readme de la capability. README sí, OpenAPI no (openapi:generate falla); vio la rama del intento 2.
+
+## Prompt 4
+
+**Modelo:** Opus 5.5 Medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability `tasks` el endpoint `DELETE /api/v1/tasks/:id`, que borra una tarea y devuelve `204` sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de `tasks`.
+```
+
+**Qué salió:** 
+Salio todo bien,modifico tasks_controlles.ts, routes.ts, delete.spects.ts y el readme de la capability. README y OpenAPI; encontró un ace serve viejo en :3333.
+
+## Prompt 5
+
+**Modelo:** Opus 5.5 Medium
+**Herramienta:** Claude Code
+
+```
+Añade a la capability `tasks` el endpoint `DELETE /api/v1/tasks/:id`, que borra una tarea y devuelve `204` sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de `tasks`.
+```
+
+**Qué salió:** 
+Salio todo bien,modifico tasks_controlles.ts, routes.ts, delete.spects.ts y el readme de la capability. README y .adonisjs/, siguiendo el CLAUDE.md
+
+
