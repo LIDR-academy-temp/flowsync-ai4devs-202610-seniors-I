@@ -274,3 +274,36 @@ sí, déjala más compacta y empújalo al PR
 ```
 
 **Qué salió:** dejó la Parte B en tres puntos de dos o tres frases cada uno y lo empujó al PR #190.
+
+## Prompt 25 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+enséñame cómo ha quedado crt.md entero
+```
+
+**Qué salió:** mostró `docs/evals/crt.md` completo y comprobó que coincidía con lo empujado al PR.
+
+## Prompt 26 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+enséñame cómo ha quedado prompts.md
+```
+
+**Qué salió:** mostró el índice de los 24 prompts y avisó de que faltaban los dos de revisión, este y el anterior.
+
+## Prompt 27 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+sí, añádelos y empújalo al PR
+```
+
+**Qué salió:** añadió los prompts 25 a 27 y los empujó al PR #190.
