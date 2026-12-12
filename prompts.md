@@ -22,14 +22,124 @@ Borra el ejemplo de abajo cuando escribas el primero.
 
 ## Prompt 1
 
-**Modelo:** Opus 1M xHigh
+**Modelo:**  Opus 5.5 with medium effort
 **Herramienta:** Claude Code
 
 ```
-Este es el ejemplo. Bórralo.
-
-El prompt va aquí dentro, entero y con sus saltos de línea,
-para que se sepa dónde empieza y dónde acaba.
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
 ```
 
-**Qué salió:** (opcional, una línea) funcionó a la primera / tuve que insistir / me inventó una ruta que no existe.
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README
+
+## Prompt 2
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README * Especifico que leyo el readme y vio que era un ejercicio y lo que buscavamos.
+
+-- DESDE ESTE PUNTO BORRAVA EL README con la descripcion del ejercicio antes de ejecutar cada prompt --
+
+## Prompt 3
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README
+
+## Prompt 4
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README
+
+## Prompt 5
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README
+
+-- DES este punto no solo borrava el README si no tambien la regla en CLAUDE.md
+
+## Prompt 6
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README
+
+## Prompt 7
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README menos completo 
+
+## Prompt 8
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README
+
+## Prompt 9
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README menos completo
+
+## Prompt 10
+
+**Modelo:**  Opus 5.5 with medium effort
+**Herramienta:** Claude Code
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el
+  controlador que ya existe y declara su ruta junto a las demás de tasks
+```
+
+**Qué salió:** Realizo la tarea y añadio el endpoint tambien la documentacion en el README
