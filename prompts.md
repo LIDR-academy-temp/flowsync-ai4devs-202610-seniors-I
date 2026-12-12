@@ -329,3 +329,14 @@ añade este prompt a prompts.md y empújalo al PR
 ```
 
 **Qué salió:** añadió los prompts 28 y 29 y los empujó al PR #190.
+
+## Prompt 30 — sesión de apoyo
+
+**Modelo:** Opus 5.5
+**Herramienta:** Claude Code
+
+```
+añade este prompt a prompts.md y empújalo al PR
+```
+
+**Qué salió:** el mismo texto que el prompt 29, lanzado otra vez. Lo añadió como prompt 30 y lo empujó al PR #190.
