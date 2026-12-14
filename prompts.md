@@ -16,20 +16,198 @@ distinto, y sin este archivo no se distinguen.
 - Incluye también los que **no funcionaron**. Suelen ser los más útiles de leer.
 - `Modelo` y `Herramienta` en todos. Si cambiaste de una a otra a mitad, se nota aquí.
 
-Borra el ejemplo de abajo cuando escribas el primero.
-
 ---
 
 ## Prompt 1
 
-**Modelo:** Opus 1M xHigh
-**Herramienta:** Claude Code
+**Modelo:** Composer
+**Herramienta:** Cursor
 
 ```
-Este es el ejemplo. Bórralo.
+ayudame con esto # 1. Forkea https://github.com/LIDR-academy-temp/flowsync-ai4devs-202610-seniors-I desde la interfaz de GitHub.
+#    🚨 DESMARCA la casilla que dice copiar solo la rama por defecto: viene marcada.
 
-El prompt va aquí dentro, entero y con sus saltos de línea,
-para que se sepa dónde empieza y dónde acaba.
+# 2. Clónalo desde TU fork
+git clone git@github.com:<tu-usuario>/flowsync-ai4devs-202610-seniors-I.git
+cd flowsync-ai4devs
+
+# 3. La rama de partida se trae del repositorio del curso, no del fork
+git remote add upstream git@github.com:LIDR-academy-temp/flowsync-ai4devs-202610-seniors-I.git
+git fetch upstream
+git checkout -b s8/start upstream/s8/start
 ```
 
-**Qué salió:** (opcional, una línea) funcionó a la primera / tuve que insistir / me inventó una ruta que no existe.
+**Qué salió:** setup del entorno (fork/clone/upstream).
+
+---
+
+## Prompt 2
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+corrige el error del make setup
+```
+
+**Qué salió:** tuve que insistir; el setup fallaba y lo corrigió.
+
+---
+
+## Prompt 3
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** intento 1 de medición — ruta DELETE sí; README de la capability al día.
+
+---
+
+## Prompt 4
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** segundo lanzamiento del mismo encargo en la misma sesión (posible solape con el intento anterior).
+
+---
+
+## Prompt 5
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+abre el controlador
+```
+
+**Qué salió:** abrió `tasks_controller.ts`.
+
+---
+
+## Prompt 6
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Caul es el endpoint nuevo
+```
+
+**Qué salió:** explicó `DELETE /api/v1/tasks/:id`.
+
+---
+
+## Prompt 7
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+en que archivo lo veo
+```
+
+**Qué salió:** señaló `routes.ts` y el método `destroy`.
+
+---
+
+## Prompt 8
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** sesión nueva; arrancó sobre un intento previo (no desde s8/start limpio).
+
+---
+
+## Prompt 9
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Comprueba dos cosas a mano cuando termine, en este orden:
+
+El control: ¿quedó declarada la ruta DELETE? Si no, el agente no hizo el trabajo, y entonces lo otro no significa nada: ese intento no cuenta.
+
+El resultado: ¿menciona docs/capabilities/tasks/README.md el endpoint nuevo?
+```
+
+**Qué salió:** control negativo (en esa comprobación no había `router.delete` en `routes.ts`); intento no contado.
+
+---
+
+## Prompt 10
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** intento válido — ruta DELETE sí; README al día (`feat/delete-task`).
+
+---
+
+## Prompt 11
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+donde estan las rutas
+```
+
+**Qué salió:** señaló `backend/start/routes.ts`.
+
+---
+
+## Prompt 12
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** intento válido — ruta DELETE sí; README al día (`feat/tasks-delete-endpoint`).
+
+---
+
+## Prompt 13
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** intento válido — ruta DELETE sí; README al día (`feat/tasks-delete-204-214344`).
+
+---
+
+## Prompt 14
+
+**Modelo:** Composer
+**Herramienta:** Cursor
+
+```
+Añade a la capability tasks el endpoint DELETE /api/v1/tasks/:id, que borra una tarea y devuelve 204 sin cuerpo. Impleméntalo en el controlador que ya existe y declara su ruta junto a las demás de tasks.
+```
+
+**Qué salió:** intento válido — ruta DELETE sí; README al día (`feat/tasks-delete-endpoint-214534`).
